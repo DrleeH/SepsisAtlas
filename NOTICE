@@ -1,0 +1,10 @@
+This repository contains the Sepsis Atlas website and the scripts that build its warehouse.
+It does not contain the database.
+
+The warehouse file sepsis_expr_offline.duckdb is distributed separately under CC BY 4.0.
+That licence covers the compilation and the statistics computed by the authors.
+Expression matrices remain available from GEO under the terms of each series.
+Literature sentences are short quotations identified by PubMed identifier.
+Full texts are not redistributed.
+
+The AI assistant reads an API key from a file outside this repository. Do not commit that file.
