@@ -15,7 +15,7 @@ cd frontend && npm install && cd ..
 ./start.sh
 ```
 
-The site is at <http://127.0.0.1:5173> and the API is at <http://127.0.0.1:8765/api/stats>.
+The site is at <https://sepsisatlas.com> and the API is at <https://sepsisatlas.com/api/stats>.
 
 Gene-page summaries and clinical annotations are read from `data/` beside this repository. Those files are part of the data release, not this code repository.
 
